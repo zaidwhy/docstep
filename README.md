@@ -196,7 +196,7 @@ This extension now supports custom templates. The extension uses the [mustache.j
 {{#exceptionsExist}}    - display contents if exceptions exist
 {{/exceptionsExist}}
 
-{{#yieldsExist}}        - display contents if returns exist
+{{#yieldsExist}}        - display contents if yields exist
 {{/yieldsExist}}
 
 {{#returnsExist}}       - display contents if returns exist
