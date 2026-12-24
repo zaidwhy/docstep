@@ -121,7 +121,8 @@ export interface Rename {
 /**
  * A renamed parameter looks like one documented name gone and one new name in the signature.
  * It counts as a rename only when that is the whole difference and both follow the same
- * surviving parameter, so a description is never moved onto an unrelated parameter. Starred
+ * surviving parameter. Position is all it sees: an unrelated parameter put in the same place
+ * also counts, and gets the old description. Starred
  * parameters are left out: their stars belong to the description's meaning.
  */
 export function findRename(documented: string[], params: SignatureParam[]): Rename | undefined {
